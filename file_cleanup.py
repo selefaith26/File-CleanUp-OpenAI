@@ -19,7 +19,7 @@ except ImportError:
 # Replace YOUR_API_KEY_HERE with your Groq API key
 # Get one free at: https://console.groq.com
 
-API_KEY          = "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"
+API_KEY          = "YOUR_API_KEY_HERE"
 DAYS_THRESHOLD   = 60
 DOWNLOADS_FOLDER = Path.home() / "Downloads"
 DELETE_FOLDER    = Path.home() / "Downloads" / "ToDelete"

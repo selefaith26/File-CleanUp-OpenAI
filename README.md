@@ -43,12 +43,11 @@ pip install groq
 **Step 3 — Add your API key to the code:**
 Open file_cleanup.py and find this line:
 ```
-API_KEY = "-----"
+API_KEY = "YOUR_API_KEY_HERE"
 ```
-Replace ----- with your actual Groq key.
+Replace YOUR_API_KEY_HERE with your actual Groq key.
 
-(For educational purposes, my api key will remain public until assignment is graded then it will be removed for privacy purposes.)
-
+(For privacy purposes, my personal API Key has been removed but is shown for educational purposes within the demo video)
 ---
 
 ## How to Run
